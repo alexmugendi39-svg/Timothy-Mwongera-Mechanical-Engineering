@@ -11,7 +11,7 @@ body{background:#f4f6f9;color:#1a2530}
 a{text-decoration:none}
 .top{background:#0a1f33;color:#fff;padding:8px 5%;display:flex;justify-content:space-between;font-size:13px}
 .top b{color:#ffcc00}
-header{background:#fff;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:99;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+header{background:#fff;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:99}
 .logo{font-size:20px;font-weight:900}.logo span{color:#f59e0b}
 .btn{background:#f59e0b;color:#111;padding:11px 18px;border-radius:30px;font-weight:800;display:inline-block}
 .btn-dark{background:#0a1f33;color:#fff}
@@ -20,12 +20,7 @@ header{background:#fff;padding:14px 5%;display:flex;justify-content:space-betwee
 .hero p{margin:14px 0;line-height:1.6}
 .card{background:#fff;border-radius:16px;padding:18px;color:#222}
 .card input,.card select{width:100%;padding:10px;margin:6px 0;border:1px solid #ddd;border-radius:10px}
-.section{padding:35px 5%}.section h2{text-align:center;font-size:28px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.service{background:#fff;padding:16px;border-radius:14px}
-.service img{width:100%;height:160px;object-fit:cover;border-radius:10px}
-.service p{color:#555;font-size:14px;line-height:1.5}
-@media(max-width:800px){.hero,.grid{grid-template-columns:1fr}}
+@media(max-width:800px){.hero{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -40,55 +35,62 @@ header{background:#fff;padding:14px 5%;display:flex;justify-content:space-betwee
 <a class="btn btn-dark" href="#contact">📄 Hire Me</a>
 </div>
 <div>
-<img src="https://images.pexels.com/photos/2117937/pexels-photo-2117937.jpeg?auto=compress&cs=tinysrgb&w=800" style="width:100%;height:220px;object-fit:cover;border-radius:16px;border:4px solid #ffcc00">
+<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800" style="width:100%;height:220px;object-fit:cover;border-radius:16px;border:4px solid #ffcc00">
 <div class="card" style="margin-top:10px"><h3>Hire Timothy</h3><input placeholder="Your Name"><input placeholder="Phone"><select><option>What do you need?</option><option>CAT Diagnostics</option><option>Engine Overhaul</option><option>Hydraulics</option><option>Workshop Manager</option></select><a class="btn" style="width:100%;text-align:center" href="https://wa.me/254710567127">Send on WhatsApp</a></div>
 </div>
 </section>
+<style>
+.section{padding:35px 5%}.section h2{text-align:center;font-size:28px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.service{background:#fff;padding:16px;border-radius:14px}
+.service img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+.service p{color:#555;font-size:14px;line-height:1.5}
+@media(max-width:800px){.grid{grid-template-columns:1fr}}
+</style>
 <section class="section">
 <h2>My Expertise</h2>
 <p style="text-align:center;color:#666;margin:10px 0 20px">30+ years hands-on. Sio theory tu.</p>
 <div class="grid">
 <div class="service">
-<img src="https://images.pexels.com/photos/2117937/pexels-photo-2117937.jpeg?auto=compress&cs=tinysrgb&w=600" loading="lazy">
+<img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600" loading="lazy">
 <h3>🚜 Heavy Mobile Equipment</h3>
 <p>Maintenance of mining, haulage fleet. Servicing 50hr - 2000hr. Breakdown repairs.</p>
 </div>
 <div class="service">
-<img src="https://images.pexels.com/photos/162568/oil-refinery-plant-162568.jpeg?auto=compress&cs=tinysrgb&w=600" loading="lazy">
+<img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600" loading="lazy">
 <h3>⚙️ CAT Diagnostics ET & SIS</h3>
 <p>CAT Electronic Technician diagnostics, calibration, fault codes, system checks.</p>
 </div>
 <div class="service">
-<img src="https://images.pexels.com/photos/1108101/pexels-photo-1108101.jpeg?auto=compress&cs=tinysrgb&w=600" loading="lazy">
+<img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600" loading="lazy">
 <h3>🔧 Engine Overhaul CAT C-Series</h3>
 <p>Engine removal & installation CAT C6.4 - C32. Complete overhaul & testing.</p>
 </div>
 <div class="service">
-<img src="https://images.pexels.com/photos/221027/pexels-photo-221027.jpeg?auto=compress&cs=tinysrgb&w=600" loading="lazy">
+<img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600" loading="lazy">
 <h3>💧 Hydraulics & Powertrain</h3>
 <p>Hydraulic rebuilds, transmission, torque converter, final drive, brake & clutch (D11T, D10T).</p>
 </div>
 <div class="service">
-<img src="https://images.pexels.com/photos/236705/pexels-photo-236705.jpeg?auto=compress&cs=tinysrgb&w=600" loading="lazy">
+<img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600" loading="lazy">
 <h3>🏭 Plant & Steam Plant</h3>
 <p>Steam plant operations, preventive & breakdown maintenance, installation.</p>
 </div>
 <div class="service">
-<img src="https://images.pexels.com/photos/2933243/pexels-photo-2933243.jpeg?auto=compress&cs=tinysrgb&w=600" loading="lazy">
+<img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=600" loading="lazy">
 <h3>👨‍💼 Fleet & Workshop Management</h3>
 <p>Fleet supervision, maintenance planning, team supervision, ISO 9001 & safety.</p>
 </div>
 </div>
 </section>
-
 <section class="section" style="background:#fff">
 <h2>Machines I Work On</h2>
 <p style="text-align:center;color:#666;margin:10px 0 20px">Excavators, Bulldozers, Dump Trucks, Tractors, Generators</p>
 <div class="grid" style="grid-template-columns:repeat(4,1fr)">
-<img src="https://images.pexels.com/photos/2117937/pexels-photo-2117937.jpeg?auto=compress&cs=tinysrgb&w=600" loading="lazy" style="width:100%;height:130px;object-fit:cover;border-radius:10px">
-<img src="https://images.pexels.com/photos/221027/pexels-photo-221027.jpeg?auto=compress&cs=tinysrgb&w=600" loading="lazy" style="width:100%;height:130px;object-fit:cover;border-radius:10px">
-<img src="https://images.pexels.com/photos/236705/pexels-photo-236705.jpeg?auto=compress&cs=tinysrgb&w=600" loading="lazy" style="width:100%;height:130px;object-fit:cover;border-radius:10px">
-<img src="https://images.pexels.com/photos/2933243/pexels-photo-2933243.jpeg?auto=compress&cs=tinysrgb&w=600" loading="lazy" style="width:100%;height:130px;object-fit:cover;border-radius:10px">
+<img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600" loading="lazy" style="width:100%;height:130px;object-fit:cover;border-radius:10px">
+<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600" loading="lazy" style="width:100%;height:130px;object-fit:cover;border-radius:10px">
+<img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600" loading="lazy" style="width:100%;height:130px;object-fit:cover;border-radius:10px">
+<img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600" loading="lazy" style="width:100%;height:130px;object-fit:cover;border-radius:10px">
 </div>
 </section>
 <section class="section">
@@ -115,7 +117,6 @@ header{background:#fff;padding:14px 5%;display:flex;justify-content:space-betwee
 <p style="color:#555;font-size:14px;margin-top:6px">Fleet supervision, Steam plant, Installation & commissioning, Hydraulic, petrol & diesel repairs.</p>
 </div>
 </section>
-
 <section class="section" style="background:#fff">
 <h2>Education & Certifications</h2>
 <div class="grid" style="margin-top:20px">
@@ -131,30 +132,14 @@ header{background:#fff;padding:14px 5%;display:flex;justify-content:space-betwee
 <h2>Hire Timothy Today</h2>
 <p style="text-align:center;color:#666;margin:10px 0 20px">Available for full-time, contract & consultancy - Kenya & abroad</p>
 <div class="grid" style="grid-template-columns:1fr 1fr">
-<div class="service">
-<h3>📞 Contact Direct</h3>
-<p style="line-height:1.8">📍 P.O. Box 31-60200, Meru, Kenya<br>📞 <b>0710 567127 / 0780 623725</b><br>📧 mwongeratimothy144@gmail.com<br>🕒 Mon - Sat, 7am - 7pm<br>🌍 Ready to relocate</p>
-<a class="btn" href="tel:0710567127">Call Now</a>
-<a class="btn btn-dark" href="mailto:mwongeratimothy144@gmail.com">Email</a>
-</div>
-<div class="service">
-<h3>⭐ Why Hire Me?</h3>
-<p style="line-height:1.7">✅ 30+ years, sio beginner<br>✅ CAT ET & SIS Expert<br>✅ Base Titanium 10 Years<br>✅ Mantrac - CAT Dealer<br>✅ Safety Award Winner<br>✅ Can lead workshop team</p>
-</div>
+<div class="service"><h3>📞 Contact Direct</h3><p style="line-height:1.8">📍 P.O. Box 31-60200, Meru, Kenya<br>📞 <b>0710 567127 / 0780 623725</b><br>📧 mwongeratimothy144@gmail.com<br>🕒 Mon - Sat, 7am - 7pm<br>🌍 Ready to relocate</p><a class="btn" href="tel:0710567127">Call Now</a> <a class="btn btn-dark" href="mailto:mwongeratimothy144@gmail.com">Email</a></div>
+<div class="service"><h3>⭐ Why Hire Me?</h3><p style="line-height:1.7">✅ 30+ years, sio beginner<br>✅ CAT ET & SIS Expert<br>✅ Base Titanium 10 Years<br>✅ Mantrac - CAT Dealer<br>✅ Safety Award Winner<br>✅ Can lead workshop team</p></div>
 </div>
 </section>
-<footer style="background:#071425;color:#fff;padding:25px;text-align:center">
-<h3 style="color:#ffcc00">TIMOTHY MWONGERA</h3>
-<p style="color:#ccc;margin:8px 0">Mechanical Engineer | CAT Specialist | HME Expert</p>
-<p style="font-size:13px;color:#aaa">© 2026 Timothy Mwongera. Meru, Kenya.</p>
-</footer>
+<footer style="background:#071425;color:#fff;padding:25px;text-align:center"><h3 style="color:#ffcc00">TIMOTHY MWONGERA</h3><p style="color:#ccc;margin:8px 0">Mechanical Engineer | CAT Specialist | HME Expert</p><p style="font-size:13px;color:#aaa">© 2026 Timothy Mwongera. Meru, Kenya.</p></footer>
 <a href="https://wa.me/254710567127?text=Hi%20Timothy%2C%20I%20want%20to%20hire%20you" style="position:fixed;right:16px;bottom:16px;background:#25D366;color:#fff;padding:14px 18px;border-radius:50px;font-weight:800;z-index:999">💬 WhatsApp Timothy</a>
 <div onclick="toggleChat()" style="position:fixed;right:16px;bottom:80px;background:#0a1f33;color:#fff;padding:14px 18px;border-radius:50px;font-weight:800;z-index:999;cursor:pointer">🤖 Chat With Timothy</div>
-<div id="chatBox" style="display:none;position:fixed;right:16px;bottom:140px;width:320px;max-width:90vw;background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.25);z-index:999;color:#222">
-<div style="background:#0a1f33;color:#fff;padding:14px;font-weight:800">Timothy Assistant <span style="float:right;cursor:pointer" onclick="toggleChat()">X</span></div>
-<div id="chatMsgs" style="padding:12px;height:220px;overflow:auto;font-size:14px"><div style="background:#eef4ff;padding:10px;border-radius:10px">Karibu! 👋 Uliza: <b>experience, CAT, hydraulics, hire, location</b></div></div>
-<div style="display:flex;padding:8px;gap:6px"><input id="chatInput" placeholder="Andika hapa..." style="flex:1;padding:10px;border:1px solid #ddd;border-radius:20px"><button onclick="sendChat()" style="background:#f59e0b;border:0;padding:10px 14px;border-radius:20px;font-weight:800">Tuma</button></div>
-</div>
+<div id="chatBox" style="display:none;position:fixed;right:16px;bottom:140px;width:320px;max-width:90vw;background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.25);z-index:999;color:#222"><div style="background:#0a1f33;color:#fff;padding:14px;font-weight:800">Timothy Assistant <span style="float:right;cursor:pointer" onclick="toggleChat()">X</span></div><div id="chatMsgs" style="padding:12px;height:220px;overflow:auto;font-size:14px"><div style="background:#eef4ff;padding:10px;border-radius:10px">Karibu! 👋 Uliza: <b>experience, CAT, hydraulics, hire, location</b></div></div><div style="display:flex;padding:8px;gap:6px"><input id="chatInput" placeholder="Andika hapa..." style="flex:1;padding:10px;border:1px solid #ddd;border-radius:20px"><button onclick="sendChat()" style="background:#f59e0b;border:0;padding:10px 14px;border-radius:20px;font-weight:800">Tuma</button></div></div>
 <script>
 function toggleChat(){let b=document.getElementById('chatBox');b.style.display=b.style.display=='none'?'block':'none'}
 function sendChat(){let i=document.getElementById('chatInput');let q=i.value.trim().toLowerCase();if(!q)return;let m=document.getElementById('chatMsgs');m.innerHTML+='<div style="background:#fff3d6;padding:10px;border-radius:10px;margin:8px 0;text-align:right">'+i.value+'</div>';let a='Asante! Timothy ana 30+ years. WhatsApp 0710 567127 au mwongeratimothy144@gmail.com';if(q.includes('experience'))a='Timothy ana 30+ years: Base Titanium 10 yrs, Mantrac CAT Dealer 4 yrs, KTDA 14 yrs, BALE Sierra Leone. Award winner Safety & Productivity.';else if(q.includes('cat'))a='Ndiyo, CAT Specialist: CAT ET & SIS, Engine C6.4-C32 overhaul, D11T/D10T rebuilds, Hydraulics expert.';else if(q.includes('hydraulic'))a='Expert hydraulic rebuilds, transmission, torque converter, final drive, suspension cylinders.';else if(q.includes('hire')||q.includes('job'))a='Timothy is available for Workshop Manager, HME Mechanic, Fleet Manager. Tuma job kwa WhatsApp 0710 567127.';else if(q.includes('location')||q.includes('wapi'))a='Timothy ako Meru, Kenya. Ready to relocate - Kenya, Sierra Leone & mining sites.';m.innerHTML+='<div style="background:#eef4ff;padding:10px;border-radius:10px">'+a+' <br><a href="https://wa.me/254710567127">👉 WhatsApp Timothy</a></div>';i.value='';m.scrollTop=m.scrollHeight}
